@@ -1,0 +1,20 @@
+Files of this folder that are copies of files of jhalfar/superpermutations-bot, release v2.0.0 (commit 986b57c).
+Columns: SHA-256, path here, path in the bot's repository. A copy must keep its hash; test.py checks them.
+
+f49bd8fdc0a1c75e0bba86657075a6dae89a85e089a4b0b6e6e1a6d57c7493ba  dnascan.c  gens/dnascan.c
+fb0f29d32d543b71d6fcea3feebf737412ee491e5adbe3491108e4b045607175  detour.c  gens/detour.c
+b8add3cd4263849024edb4eb3099b51616d7dc627b840e53eb609488975de917  bot/dna.py  bot/dna.py
+2703e913cc317198bccdfbc73d0fc4c05378e8c055c7a1e81e676e5bdf5928c3  bot/dnajson.py  bot/dnajson.py
+b2cab17dd6e95b93024c92b9e4634ca517765e0d32ad2081ed4923a320b5e427  bot/dnarender.py  bot/dnarender.py
+3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22  bot/fonts/DejaVuSans.ttf  bot/fonts/DejaVuSans.ttf
+b184b89e3c1075f22f6b71575b6fc20d4972b3cfd3b23322ca6fd596dcaef167  bot/fonts/DejaVuSans-Bold.ttf  bot/fonts/DejaVuSans-Bold.ttf
+d75938dec098f06f0ac3c00853065d94f020be1c3c62ef1dc2975ba15b4d9b0e  bot/fonts/LICENSE_DEJAVU  bot/fonts/LICENSE_DEJAVU
+dcec2ca58b844d1c9a46981c6066a9e205ee54a99f099e7f73722e1d4afa7a8c  checker/core.py  checker/core.py
+0b64690baad8d3f9f6425671e31f2e0a09a02a272cebdf4d61ce31a9a16ed27c  checker/detour.py  checker/detour.py
+93e8e0d8285736768b53f41afc9aab97deb67e75cfb34cfcd2b50b5d87a9acd6  golden/W-0062.detour  tests/data/dna/W-0062.detour
+01a5e94bab02422eeb1aaaf6528dd4a086a1c149a6710a90b894fb9d7b4ffc93  golden/W-0205.detour  tests/data/dna/W-0205.detour
+9b28a926e0fe1930cb5af65c92c435499b947383a79dd842c33fbaac3dc4a2b9  golden/W-0206.detour  tests/data/dna/W-0206.detour
+
+Not copies (written for this folder): dna.py, test.py, test.sh, README.md, bot/config.py, checker/registry.py,
+checker/limits.py, checker/engine.py, golden/make_reference.py, golden/normalise.py, golden/expected.tsv,
+golden/pictures.tsv. The last two are made by golden/make_reference.py with the bot's own code.

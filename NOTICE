@@ -130,5 +130,31 @@ ties/ lists words of other people (Teodorescu, Pantone, rumstd, Theo H.) by thei
 5,905 letters stored there are new and were made from Teodorescu's words by replacing the first or the last chain
 of their kernel.
 
+tools/dna/ holds copies of files of my Discord bot, https://github.com/jhalfar/superpermutations-bot (release v2.0.0,
+commit 986b57c, Apache License 2.0), listed with their SHA-256 values in tools/dna/SOURCES.txt. tools/dna/detour.c is
+a port to C of the decoder of the Superpermutation Almanac's `detour` tool (src/stream.rs, src/order.rs, src/varint.rs;
+https://superpermutations.com/format.txt), whose notice is at the top of the file:
+
+    MIT License
+
+    Copyright (c) 2026 Jay Pantone
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+    documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+    rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit
+    persons to whom the Software is furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+    Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+    WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+    COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+    OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+tools/dna/golden/W-0062.detour, W-0205.detour and W-0206.detour are words of the Superpermutation Almanac (CC BY 4.0;
+W-0062 Jakub Halfar, W-0205 Jaiden Shin, W-0206 Stefan Djokovic), used as test fixtures of the word DNA. tools/dna/bot/fonts/
+holds the DejaVu Sans fonts with their licence (LICENSE_DEJAVU).
+
 By Jakub Halfar, with Claude (Opus 5.5) in Claude Code. Jakub Halfar chose the problem and directed the work; Claude
 designed and ran the searches and wrote the code and the text.

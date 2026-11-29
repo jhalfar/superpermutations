@@ -23,6 +23,9 @@ The tools behind my words of November 2026 are in five folders, each with its ow
 * [`gpucheck/`](gpucheck/README.md): coverage and deletion checks on the card, the only deletion check I have at
   n = 14, and the card load of `trailsearch`.
 
+[`dna/`](dna/README.md) computes the DNA of a word (steps by weight, joins, the ledger of its letters, the data of
+the pictures) as one JSON file, with the programs of my Discord bot, and draws the pictures from it.
+
 [`derepeat/`](derepeat/README.md) removes repeated permutation windows at the same length, with a raw-word tool
 for adjacent pairs and a splice planner for separated copies.
 

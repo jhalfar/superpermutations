@@ -19,6 +19,7 @@
 #   5. words/n8/tools/test.sh  the n = 8 word: checked, taken apart, rebuilt from its selection with HiGHS (scipy)
 #   6. proofs/n9           with PROOFS=1: the two checkers of the n = 9 result
 #   7. catalogue/          check_catalogue.py: the catalogue of results against its schema, its files and hashes
+#   8. tools/dna/test.sh   the DNA JSON of three Almanac words against the bot's own output
 # Needs: bash, gcc with OpenMP, xz, sha256sum, Python 3 with numpy and scipy.  No other solver.  About 15 minutes on
 # one thread and 1 GB of RAM.  Nothing at n = 12 or n = 13 runs here: reproduce/REPRODUCE.md has those commands and
 # their hashes.
@@ -77,6 +78,9 @@ fi
 
 part "7. catalogue/check_catalogue.py"
 "$PY" "$HERE/catalogue/check_catalogue.py" --quiet || fail "catalogue/check_catalogue.py"
+
+part "8. tools/dna/test.sh"
+PYTHON="$PY" DNA_BIN="$WORK/dna-bin" bash "$HERE/tools/dna/test.sh" || fail "tools/dna/test.sh"
 
 echo
 if [ -z "$failed" ]; then echo "ALL PARTS PASSED"; else echo "FAILED:$failed"; exit 1; fi
