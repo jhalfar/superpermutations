@@ -4,10 +4,10 @@
 
 A superpermutation on n symbols is a word that contains every permutation of the symbols as a substring. This
 repository holds superpermutations for n = 8 and 10 to 18, built with Jay Pantone's construction, and the list of
-all 45,116 minimal superpermutations for n = 6 ([`words/n6/`](words/n6/README.md)). On 21 November 2026 the word
-here for n = 10 is the shortest known. For n = 8, 11, 12, 13 and 14 there are shorter words now, by Theo H. (n = 8
-and 11) and Jay Pantone (n = 12 to 14). Most of them start from the selections of this repository (Theo H.'s
-43,930,529 for n = 11 from a block of one), and most were made with its tools; the table below names them. The
+all 45,116 minimal superpermutations for n = 6 ([`words/n6/`](words/n6/README.md)). On 29 November 2026 my words
+for n = 9 (not in this repository) and n = 10 are the shortest known; at n = 10 Jay Pantone's word has the same length.
+For n = 8 and 11 to 14 there are shorter words, by Tholsh (n = 8, called Theo H. elsewhere in this text), Stefan
+Djokovic (n = 11 and 14), Jaiden Shin (n = 12) and Mitsunao Takesue (n = 13); the table below names them. The
 current records are on the [Superpermutation Almanac](https://superpermutations.com). The Almanac stops at
 n = 14. For n = 17 and 18 these are the shortest words I know of, and for n = 15 and 16 Derek Mahoney reports
 shorter ones. The repository also holds the inputs that rebuild the words, the programs that made them, and Lean
@@ -48,29 +48,34 @@ batch, each a cut-down copy of a part of [`proofs/lean/`](proofs/lean/README.md)
 
 ## The words
 
-| n | my word here | on the Almanac | shortest known on 21 November 2026 |
-|---|---:|---|---|
-| 8 | 46,174 | [W-0077](https://superpermutations.com/w/W-0077) | 46,173, Theo H. ([W-0078](https://superpermutations.com/w/W-0078)), found with `tools/trailsearch.c` on the selection of this word; Jay Pantone found another word of that length ([W-0080](https://superpermutations.com/w/W-0080)) |
-| 9 | not here | [W-0103](https://superpermutations.com/w/W-0103), 408,717 | 408,717: mine ([W-0103](https://superpermutations.com/w/W-0103)) and seven more by Derek Mahoney ([W-0119](https://superpermutations.com/w/W-0119) to [W-0125](https://superpermutations.com/w/W-0125)), all from Jay Pantone's construction of [W-0099](https://superpermutations.com/w/W-0099) |
-| 10 | 4,034,855 | [W-0062](https://superpermutations.com/w/W-0062) | the same; Jay Pantone's [W-0082](https://superpermutations.com/w/W-0082) has the same length |
-| 11 | 43,930,534 | [W-0086](https://superpermutations.com/w/W-0086) | 43,930,527, Theo H. ([W-0132](https://superpermutations.com/w/W-0132)); his [W-0131](https://superpermutations.com/w/W-0131) (43,930,529) starts from the (7,2) block of my n = 11 selection and builds new selections from it |
-| 12 | 522,736,428 | [W-0113](https://superpermutations.com/w/W-0113) | 522,736,409, Jay Pantone ([W-0128](https://superpermutations.com/w/W-0128)), on the selection of my [W-0074](https://superpermutations.com/w/W-0074) with the tools of this repository; this one is from William Echols's [W-0091](https://superpermutations.com/w/W-0091) |
-| 12 | 522,736,431 | [W-0112](https://superpermutations.com/w/W-0112) | row above; this one is from Derek Mahoney's [W-0102](https://superpermutations.com/w/W-0102) |
-| 13 | 6,747,800,155 | [W-0114](https://superpermutations.com/w/W-0114) | 6,747,791,494, Jay Pantone ([W-0129](https://superpermutations.com/w/W-0129)), from a new (7,4) block that he found with [`selection/gsegip.py`](selection/gsegip.py) on the selection of my [W-0084](https://superpermutations.com/w/W-0084); this one is from his [W-0100](https://superpermutations.com/w/W-0100) with his reorder of [W-0107](https://superpermutations.com/w/W-0107), and my 6,747,800,130 ([W-0116](https://superpermutations.com/w/W-0116)) from the same line is on the Almanac but not here |
-| 14 | 93,904,778,043 | [W-0115](https://superpermutations.com/w/W-0115) | 93,904,742,542, Jay Pantone ([W-0127](https://superpermutations.com/w/W-0127)), from a new (7,5) block on the selection of my [W-0085](https://superpermutations.com/w/W-0085); this one is from his [W-0108](https://superpermutations.com/w/W-0108) |
-| 15 | 1,401,325,411,491 | the Almanac stops at n = 14 | 1,401,325,411,389, reported by Derek Mahoney ([his repository](https://github.com/dmahoney1213/superperm-words), marked tentative there; I have not checked it), from this word's plan with `uopt15` |
-| 16 | 22,320,795,912,621 | | 22,320,795,905,601, reported by Derek Mahoney ([his repository](https://github.com/dmahoney1213/superperm-words), marked tentative there; I have not checked it), the same construction run again from an n = 15 plan |
-| 17 | 377,961,971,839,096 | | this one, as far as I know |
-| 18 | 6,779,644,944,870,572 | | this one, as far as I know |
+| n | my word here | on the Almanac | my shortest on the Almanac | shortest known on 29 November 2026 |
+|---|---:|---|---|---|
+| 8 | 46,174 | [W-0077](https://superpermutations.com/w/W-0077) | same | 46,173, Tholsh ([W-0078](https://superpermutations.com/w/W-0078)), found with `tools/trailsearch.c` on the selection of this word; Jay Pantone found another word of that length ([W-0080](https://superpermutations.com/w/W-0080)) |
+| 9 | not here | [W-0103](https://superpermutations.com/w/W-0103), 408,717 | 408,692 ([W-0239](https://superpermutations.com/w/W-0239)) | 408,692: mine ([W-0239](https://superpermutations.com/w/W-0239)), 3 below Tholsh's [W-0237](https://superpermutations.com/w/W-0237) (408,695); it starts from the selection of W-0237, with the two added letters exchanged on every detached loop as in Jay Pantone's [W-0202](https://superpermutations.com/w/W-0202) and Stefan Djokovic's [W-0206](https://superpermutations.com/w/W-0206) |
+| 10 | 4,034,855 | [W-0062](https://superpermutations.com/w/W-0062) | same | the same; Jay Pantone's [W-0082](https://superpermutations.com/w/W-0082) has the same length |
+| 11 | 43,930,534 | [W-0086](https://superpermutations.com/w/W-0086) | 43,930,436 ([W-0162](https://superpermutations.com/w/W-0162), see below) | 43,930,387, Stefan Djokovic ([W-0183](https://superpermutations.com/w/W-0183)); Jay Pantone's [W-0158](https://superpermutations.com/w/W-0158) has 43,930,436 |
+| 12 | 522,736,428 | [W-0113](https://superpermutations.com/w/W-0113), from William Echols's [W-0091](https://superpermutations.com/w/W-0091) | 522,736,044 ([W-0163](https://superpermutations.com/w/W-0163), see below) | 522,735,984, Jaiden Shin ([W-0242](https://superpermutations.com/w/W-0242)) |
+| 12 | 522,736,431 | [W-0112](https://superpermutations.com/w/W-0112), from Derek Mahoney's [W-0102](https://superpermutations.com/w/W-0102) | row above | row above |
+| 13 | 6,747,800,155 | [W-0114](https://superpermutations.com/w/W-0114), from Jay Pantone's [W-0100](https://superpermutations.com/w/W-0100) with his reorder of [W-0107](https://superpermutations.com/w/W-0107) | 6,747,761,245 ([W-0188](https://superpermutations.com/w/W-0188)) | 6,747,698,223, Mitsunao Takesue ([W-0238](https://superpermutations.com/w/W-0238)) |
+| 14 | 93,904,778,043 | [W-0115](https://superpermutations.com/w/W-0115), from Jay Pantone's [W-0108](https://superpermutations.com/w/W-0108) | 93,904,705,284 ([W-0171](https://superpermutations.com/w/W-0171)) | 93,903,311,753, Stefan Djokovic ([W-0223](https://superpermutations.com/w/W-0223)) |
+| 15 | 1,401,325,411,491 | the Almanac stops at n = 14 | | 1,401,325,411,389, reported by Derek Mahoney ([his repository](https://github.com/dmahoney1213/superperm-words), marked tentative there), from this word's plan with `uopt15`; a group check of his plan with my tools found every permutation |
+| 16 | 22,320,795,912,621 | | | 22,320,795,905,601, reported by Derek Mahoney ([his repository](https://github.com/dmahoney1213/superperm-words), marked tentative there; I have not checked it), the same construction run again from an n = 15 plan |
+| 17 | 377,961,971,839,096 | | | this one, as far as I know |
+| 18 | 6,779,644,944,870,572 | | | this one, as far as I know |
+
+At n = 11 and 12 the Almanac also holds [W-0162](https://superpermutations.com/w/W-0162) (43,930,436) and [W-0163](https://superpermutations.com/w/W-0163) (522,736,044): Jay Pantone's [W-0158](https://superpermutations.com/w/W-0158) and [W-0160](https://superpermutations.com/w/W-0160) with their repeated permutations removed, at the same length, made with [`tools/derepeat/`](tools/derepeat/README.md). The other words in the column "my shortest on the Almanac" are my own work on top of the words their Almanac notes name.
 
 The word for n = 14 is stored in the Almanac's Detour format and the words for n = 15 to 18 as recipes (below).
 My earlier words for n = 12 to 14 stay in the repository: 522,736,969
 ([W-0074](https://superpermutations.com/w/W-0074)), 6,747,801,798 ([W-0084](https://superpermutations.com/w/W-0084))
 and 93,904,804,405 ([W-0085](https://superpermutations.com/w/W-0085), the recipe in
-[`recipes/n14/`](recipes/n14/README.md)). Four of my words on the Almanac are not in this repository: 408,717 for
-n = 9 ([W-0103](https://superpermutations.com/w/W-0103)), 522,736,440 for n = 12
-([W-0098](https://superpermutations.com/w/W-0098)), and 6,747,800,688 ([W-0105](https://superpermutations.com/w/W-0105))
-and 6,747,800,130 ([W-0116](https://superpermutations.com/w/W-0116)) for n = 13. The words here for n = 12 are
+[`recipes/n14/`](recipes/n14/README.md)). Several of my words on the Almanac are not in this repository: for n = 9
+408,692 ([W-0239](https://superpermutations.com/w/W-0239)) and 408,717
+([W-0103](https://superpermutations.com/w/W-0103)); for n = 12 522,736,133 ([W-0146](https://superpermutations.com/w/W-0146))
+and 522,736,440 ([W-0098](https://superpermutations.com/w/W-0098)); for n = 13 6,747,761,245
+([W-0188](https://superpermutations.com/w/W-0188)), 6,747,800,688 ([W-0105](https://superpermutations.com/w/W-0105))
+and 6,747,800,130 ([W-0116](https://superpermutations.com/w/W-0116)); for n = 14 93,904,705,284
+([W-0171](https://superpermutations.com/w/W-0171)). The Almanac lists the others in between. The words here for n = 12 are
 shorter than W-0098; the word here for n = 13 is shorter than W-0105 and 25 letters longer than W-0116. The Almanac's
 front page is the current table; the lengths these words beat when they were published are in
 [`NOTES.md`](NOTES.md#the-words-and-the-records-they-beat).
@@ -241,7 +246,8 @@ deletion check I have there. The word for n = 14 is also checked by `vfast` on t
 file as above (about an hour on one thread, 11 GB); the earlier word for n = 14 is checked by
 `recipes/n14/decode.sh ... check` in the same way. Both found all 87,178,291,200 permutations. The word for n = 15 is checked by
 `recipes/n15/check.sh` (a group check, 15 to 22 minutes on 4 threads) and the word for n = 16 by
-`recipes/n16/check.sh` on a graphics card (four passes of 19 minutes, or one pass with `core` in 13 minutes); the word for
+`recipes/n16/check.sh` on a graphics card (four passes of 19 minutes, or one pass with `core` in 13 minutes), and also
+by the exact group check of [superpermutations-bot](https://github.com/jhalfar/superpermutations-bot) (about 10.4 hours); the word for
 n = 17 by `recipes/n17/check.sh core` (3.6 to 3.8 hours on an RTX 5090), and the word for n = 18 by the
 probabilistic `recipes/n18/check.sh card` (3.3 days).
 
@@ -302,7 +308,7 @@ python3 words/n8/tools/n8.py rebuild words/n8/selection-46174.txt -o w46174.txt 
 | [`foreman/`](foreman/README.md) | a scheduler that runs the search tools on a word in turns, and the recipe of the n = 12 word of 522,736,429 letters |
 | [`ties/`](ties/README.md) | the words of the record length of 9 October 2026 for n = 7, 9 and 10 (for n = 9 there are shorter words since November) and of the earlier record length 46,181 for n = 8: 85 new words of 5,905 letters, which published words are the same, 1,223 rotations at n = 8 |
 | [`proofs/n7_5901/`](proofs/n7_5901/README.md) | $`L(7) \ge 5{,}901`$: the written proof, the search programs, Table C, the trust level of every search |
-| [`proofs/n9/`](proofs/n9/README.md) | 408,731 cannot be beaten at n = 9 with Pantone's closed trails, in three families of words (shorter words on other closed trails exist since November: [W-0099](https://superpermutations.com/w/W-0099), [W-0103](https://superpermutations.com/w/W-0103)) |
+| [`proofs/n9/`](proofs/n9/README.md) | 408,731 cannot be beaten at n = 9 with Pantone's closed trails, in three families of words (shorter words on other closed trails exist since November, from [W-0099](https://superpermutations.com/w/W-0099) to [W-0239](https://superpermutations.com/w/W-0239)) |
 | [`proofs/lean/`](proofs/lean/README.md) | the Lean proofs, and one command that checks a word of your own |
 | [`catalogue/`](catalogue/CATALOGUE.md) | every result with its status, evidence and the command that reruns it ([`schema.md`](catalogue/schema.md)) |
 | [`NOTES.md`](NOTES.md) | the account of every step |
