@@ -96,6 +96,11 @@ groups can be split into 8 chains in 56 ways (`parts10.py`). For each split an i
 the chains, the join at which each is cut open, and which big trails stand in which gap (`chain10.py`). `plans10.py`
 values the result exactly and writes the plan. 25 of the 56 splits give 4,034,855.
 
+The chain model keeps the chains of six whole. [`routes10/`](routes10/README.md) drops that: in the same class (every
+object crossed once, the cuts and modes of `tl10.py`) a chain is any run of groups. A Lagrangian bound over routes
+of chains and blocks, fixing and an exhaustive search found a word of 4,034,854 letters with seven chains, and no
+shorter word of the class inside the limits given there.
+
 ## What is exact, what is optimal in which class, what is a heuristic
 
 | statement | program | status |
@@ -521,6 +526,7 @@ n = 10 and the bounds for Pantone's pieces:
   top-level objects, the exact programme inside a group, the fixed-order pass on whole trails (modules).
 - `gt.py`: the table of traversals of every group.
 - `cert10.py`, `cert11.py`: the lower bounds at n = 10 and n = 11.
+- `routes10/`: the route search at n = 10 and the word of 4,034,854 letters (its own README).
 - `t_minplus.py`, `anatomy.py`, `check10m.py`, `check11.py`: the checks of the bounds on random cuts and on real
   words.
 

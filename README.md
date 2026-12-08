@@ -5,7 +5,8 @@
 A superpermutation on n symbols is a word that contains every permutation of the symbols as a substring. This
 repository holds superpermutations for n = 8 and 10 to 18, built with Jay Pantone's construction, and the list of
 all 45,116 minimal superpermutations for n = 6 ([`words/n6/`](words/n6/README.md)). On 29 November 2026 my words
-for n = 9 (not in this repository) and n = 10 are the shortest known; at n = 10 Jay Pantone's word has the same length.
+for n = 9 (not in this repository) and n = 10 are the shortest known; at n = 10 Jay Pantone's word had the same length
+until my word of 4,034,854 letters of 8 December.
 For n = 8 and 11 to 14 there are shorter words, by Tholsh (n = 8, called Theo H. elsewhere in this text), Stefan
 Djokovic (n = 11 and 14), Jaiden Shin (n = 12) and Mitsunao Takesue (n = 13); the table below names them. The
 current records are on the [Superpermutation Almanac](https://superpermutations.com). The Almanac stops at
@@ -52,7 +53,7 @@ batch, each a cut-down copy of a part of [`proofs/lean/`](proofs/lean/README.md)
 |---|---:|---|---|---|
 | 8 | 46,174 | [W-0077](https://superpermutations.com/w/W-0077) | same | 46,173, Tholsh ([W-0078](https://superpermutations.com/w/W-0078)), found with `tools/trailsearch.c` on the selection of this word; Jay Pantone found another word of that length ([W-0080](https://superpermutations.com/w/W-0080)) |
 | 9 | not here | [W-0103](https://superpermutations.com/w/W-0103), 408,717 | 408,692 ([W-0239](https://superpermutations.com/w/W-0239)) | 408,692: mine ([W-0239](https://superpermutations.com/w/W-0239)), 3 below Tholsh's [W-0237](https://superpermutations.com/w/W-0237) (408,695); it starts from the selection of W-0237, with the two added letters exchanged on every detached loop as in Jay Pantone's [W-0202](https://superpermutations.com/w/W-0202) and Stefan Djokovic's [W-0206](https://superpermutations.com/w/W-0206) |
-| 10 | 4,034,855 | [W-0062](https://superpermutations.com/w/W-0062) | same | the same; Jay Pantone's [W-0082](https://superpermutations.com/w/W-0082) has the same length |
+| 10 | 4,034,854 | [W-0287](https://superpermutations.com/w/W-0287) | same | 4,034,855: mine ([W-0062](https://superpermutations.com/w/W-0062)) and Jay Pantone's ([W-0082](https://superpermutations.com/w/W-0082)); the word here, of 8 December, is one letter shorter |
 | 11 | 43,930,534 | [W-0086](https://superpermutations.com/w/W-0086) | 43,930,436 ([W-0162](https://superpermutations.com/w/W-0162), see below) | 43,930,387, Stefan Djokovic ([W-0183](https://superpermutations.com/w/W-0183)); Jay Pantone's [W-0158](https://superpermutations.com/w/W-0158) has 43,930,436 |
 | 12 | 522,736,428 | [W-0113](https://superpermutations.com/w/W-0113), from William Echols's [W-0091](https://superpermutations.com/w/W-0091) | 522,736,044 ([W-0163](https://superpermutations.com/w/W-0163), see below) | 522,735,984, Jaiden Shin ([W-0242](https://superpermutations.com/w/W-0242)) |
 | 12 | 522,736,431 | [W-0112](https://superpermutations.com/w/W-0112), from Derek Mahoney's [W-0102](https://superpermutations.com/w/W-0102) | row above | row above |
@@ -66,7 +67,8 @@ batch, each a cut-down copy of a part of [`proofs/lean/`](proofs/lean/README.md)
 At n = 11 and 12 the Almanac also holds [W-0162](https://superpermutations.com/w/W-0162) (43,930,436) and [W-0163](https://superpermutations.com/w/W-0163) (522,736,044): Jay Pantone's [W-0158](https://superpermutations.com/w/W-0158) and [W-0160](https://superpermutations.com/w/W-0160) with their repeated permutations removed, at the same length, made with [`tools/derepeat/`](tools/derepeat/README.md). The other words in the column "my shortest on the Almanac" are my own work on top of the words their Almanac notes name.
 
 The word for n = 14 is stored in the Almanac's Detour format and the words for n = 15 to 18 as recipes (below).
-My earlier words for n = 12 to 14 stay in the repository: 522,736,969
+My earlier words for n = 10 and 12 to 14 stay in the repository: 4,034,855
+([W-0062](https://superpermutations.com/w/W-0062)), 522,736,969
 ([W-0074](https://superpermutations.com/w/W-0074)), 6,747,801,798 ([W-0084](https://superpermutations.com/w/W-0084))
 and 93,904,804,405 ([W-0085](https://superpermutations.com/w/W-0085), the recipe in
 [`recipes/n14/`](recipes/n14/README.md)). Several of my words on the Almanac are not in this repository: for n = 9
@@ -158,7 +160,7 @@ only the BLAKE3). The list has the newest word for each n; [`SHA256SUMS`](SHA256
 archive, word and plan, the earlier words included.
 
     n = 8    66ec57ba428e0ac1affc5503b86821920f0def27380697317033911a6628cddd
-    n = 10   09e2c807aea5f0890d257f97d5d447c0235d41df9589caff8899f01d2016f7f6
+    n = 10   707d9d6b5c911d1590a09d72283d760f2c5fc953d12b4f0d11a61e8d28db11d7
     n = 11   fea642b8f56e7ab7259a0852fd6cb8ae6f76fffeb407b709ac330726b0a131f2
     n = 12   3c13d84304dd43c53859ed19ef995ae52cee69cb5faa361efa236dca94ef72a3   (522,736,428)
     n = 12   f8f240eb269def562bbb1e4bd3b90dc5f7aab0b3d3c9cea6def4b3e97b5af347   (522,736,431)
@@ -255,8 +257,11 @@ probabilistic `recipes/n18/check.sh card` (3.3 days).
 
 Each word rebuilds from a selection (what the closed trails are) and a plan (their order and cuts).
 [`reproduce/`](reproduce/REPRODUCE.md) holds both for the words of 4,034,855, 43,930,578, 522,737,175 and
-6,747,802,393 letters, with a generator and the hashes to expect: Python 3 and a C compiler, no solver. The two
-words of November for n = 12 are on the n = 12 base word of `reproduce/` too (`work/n12-base.txt`, SHA-256
+6,747,802,393 letters, with a generator and the hashes to expect: Python 3 and a C compiler, no solver. The word
+of 4,034,854 letters for n = 10 is on the n = 10 base word of `reproduce/` as well: its plan
+`plan/trailsearch-10-4034854.plan` rebuilds it letter for letter, with `reproduce/tools/applyplan.py` or with
+`tools/trailsearch.c --plan-in ... --time 0`, and [`arrange/routes10/`](arrange/routes10/README.md) holds the search
+that found it. The two words of November for n = 12 are on the n = 12 base word of `reproduce/` too (`work/n12-base.txt`, SHA-256
 `0d36cdd0...`, which [`foreman/recipe/RECIPE.md`](foreman/recipe/RECIPE.md) calls `base12_hybrid_e.txt`), even though
 they start from W-0102 and W-0091: their plans `plan/trailsearch-12-522736428.plan` and
 `plan/trailsearch-12-522736431.plan` rebuild them letter for letter. The earlier words for n = 12 and 13 are on the
@@ -303,7 +308,7 @@ python3 words/n8/tools/n8.py rebuild words/n8/selection-46174.txt -o w46174.txt 
 | [`reproduce/`](reproduce/REPRODUCE.md) | selection, plan, generator and checker for four words |
 | [`plan/`](plan/), [`plan/history/`](plan/history/README.md) | plans of the newest and of the earlier words |
 | [`selection/`](selection/README.md) | how the selections were found: block searches and their checkers |
-| [`arrange/`](arrange/README.md) | how closed trails become a first plan: chains, their order, the lift from 12 to 13, the n = 10 construction, bounds |
+| [`arrange/`](arrange/README.md) | how closed trails become a first plan: chains, their order, the lift from 12 to 13, the n = 10 construction, bounds; in [`routes10/`](arrange/routes10/README.md) the route search behind the n = 10 word of 4,034,854 letters |
 | [`tools/`](tools/README.md) | the C programs that shorten a plan, one line per program, and their tests; in its subfolders the tools of November (card passes, reorder, pipeline, check before publication, card checks) |
 | [`foreman/`](foreman/README.md) | a scheduler that runs the search tools on a word in turns, and the recipe of the n = 12 word of 522,736,429 letters |
 | [`ties/`](ties/README.md) | the words of the record length of 9 October 2026 for n = 7, 9 and 10 (for n = 9 there are shorter words since November) and of the earlier record length 46,181 for n = 8: 85 new words of 5,905 letters, which published words are the same, 1,223 rotations at n = 8 |

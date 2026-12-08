@@ -117,6 +117,7 @@ best published word, for the words of November the Almanac record on the day I s
 |---|---:|---:|---|---:|
 | 8 | 46,174 | 46,178 | William Echols | -4 |
 | 10 | 4,034,855 | 4,034,873 | rumstd | -18 |
+| 10 | 4,034,854 | 4,034,855 | mine (W-0062) and Jay Pantone (W-0082) | -1 |
 | 11 | 43,930,534 | 43,930,548 | Jay Pantone | -14 |
 | 12 | 522,736,969 | 522,737,173 | Theo H. | -204 |
 | 13 | 6,747,801,798 | 6,747,918,066 | Jay Pantone | -116,268 |
@@ -1042,6 +1043,23 @@ that can be deleted. At 418 KB the word fits the repository as a Detour file, so
 **n = 9.** My 408,717 ([W-0103](https://superpermutations.com/w/W-0103)) comes from Jay Pantone's construction of
 W-0099. It is on the Almanac and not in this repository.
 
+# Part nine: n = 10, a route search (7 and 8 December)
+
+The n = 10 word of 4,034,855 letters (W-0062) is the optimum of the chain model of the n = 10 section: 8 whole
+chains of six groups with blocks of big trails between them. Jay Pantone's W-0082 has the same length. To look past
+that model I kept the class of `arrange/tl10.py` (every group and every big trail crossed once, overlaps of at most
+7) and let the chains be any runs of groups. A word with m chains is then a route E, block, chain, block, ..., chain,
+block, E. A Lagrangian bound over routes, with one price per group and per big trail, rules out most numbers of
+chains at once; where it does not, the pieces that cannot lie in a word of 990 half letters or less are removed and
+an exhaustive search runs over the rest. The chains are priced by a depth-first search in C that uses a window fact
+of the group tables (any six consecutive links of a chain cost at least 4 quarter letters above the cheapest).
+
+The search found a plan of 990 with seven chains, of 6, 5, 1, 24, 1, 5 and 6 groups: 4,034,854 letters, one below
+W-0062 and W-0082 ([W-0287](https://superpermutations.com/w/W-0287)). Inside the limits of the search no word of
+class A on these pieces is shorter, and no other number of chains reaches 990. The plan is
+`plan/trailsearch-10-4034854.plan`, on the n = 10 base word of `reproduce/`; the search, its limits, what is proved
+and what is only computed are in [`arrange/routes10/`](arrange/routes10/README.md).
+
 # What gave nothing
 
 Each item says what was tried and the numbers that show the result.
@@ -1203,6 +1221,9 @@ segments, or close a loop around other pieces. For these two the bound of 4,034,
 word. It is a linear relaxation, and I have an argument, not a computation, that better prices cannot raise it.
 It could write a big trail in more than one segment, and for that I have no bound. Or it could use an overlap of
 more than 7 letters, or other closed trails.
+
+The word of 4,034,854 letters of 8 December (part nine) does the first: its runs of groups are not the chains of
+six. Inside the limits of [`arrange/routes10/`](arrange/routes10/README.md) no word of its class is shorter.
 
 For C at n = 12 the bound says more than one number. The small trails alone need at least 12,432 letters of cuts
 and joins, the best run systems I constructed need about 13,900 and the word pays about 15,100. Part of this
